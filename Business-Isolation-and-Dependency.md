@@ -2,4 +2,4 @@
 
 
 
-![image](https://github.com/eugeneliu520/springbootlootcrate/assets/116732414/3520b62d-a4a9-4dc8-a51f-5279012862ac)
+<img width="685" alt="image" src="https://github.com/eugeneliu520/springbootlootcrate/assets/116732414/9976eb65-ed8e-4685-8b44-f56081700f5e">
