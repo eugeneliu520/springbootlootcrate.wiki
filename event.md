@@ -1,1 +1,1 @@
-![image](https://github.com/eugeneliu520/springbootlootcrate/assets/116732414/94fc0f83-80ad-442f-94f9-19cce9bd7794)
+![image](https://github.com/eugeneliu520/springbootlootcrate/assets/116732414/4c405e41-bc26-4dbe-a872-a1d5930043af)
